@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "Marink Tattoo Studio",
+    "tagline": "Estudio de Tatuajes & Piercing",
+    "city": "Ronda",
+    "neighborhood": "Centro",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "MARINK TATTOO STUDIO — Estudio de Tatuajes y Piercing en Ronda (Málaga)",
+    "description": "Estudio de tatuajes y piercing en Ronda, Málaga. Especialistas en Realismo, Blackwork, Fine Line y Japonés en Calle San José 3, bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34677762666",
+    "phone_display": "+34 677 76 26 66",
+    "instagram_handle": "marink.tattoo.studio",
+    "instagram_url": "https://www.instagram.com/marink.tattoo.studio/",
+    "address": "Calle San José, 3 · 29400 Ronda, Málaga",
+    "schedule": "Martes a Sábado · 11:00 a 14:00 (tardes con cita previa)",
+    "maps_query": "Calle San Jose 3, 29400 Ronda, Malaga, Espana",
+    "whatsapp_default_msg": "Hola Marink Tattoo Studio, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "Marink Tattoo Studio",
+    "legal_address": "Calle San José, 3, 29400 Ronda, Málaga, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.png"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "video": "assets/videos/video-01.mp4",
+        "alt": "Tatuaje blackwork ornamental con trazos sólidos y degradados en pierna",
+        "title": "Blackwork ornamental",
+        "category": "blackwork",
+        "artist": "Alba Marín",
+        "style_label": "Blackwork · 5h sesión",
+        "year": "2026",
+        "caption": "BLACKWORK / ALBA MARÍN · PIERNA · SESIÓN DE 5 HORAS — TRAZO SÓLIDO Y SOMBRA ORGÁNICA"
+      },
+      {
+        "video": "assets/videos/video-02.mp4",
+        "alt": "Tatuaje cyber sigilism y blackwork orgánico en cadera y costado",
+        "title": "Sigilo orgánico",
+        "category": "blackwork",
+        "artist": "Aroa Castaño",
+        "style_label": "Blackwork · 4h sesión",
+        "year": "2026",
+        "caption": "BLACKWORK / AROA CASTAÑO · CADERA Y COSTADO · SESIÓN DE 4 HORAS — LÍNEA FLUIDA Y NEGRO SÓLIDO"
+      },
+      {
+        "video": "assets/videos/video-03.mp4",
+        "alt": "Tatuaje de realismo de retrato con sombrero y caligrafía en brazo",
+        "title": "Retrato y caligrafía",
+        "category": "realismo",
+        "artist": "Alba Marín",
+        "style_label": "Realismo · 5h sesión",
+        "year": "2025",
+        "caption": "REALISMO / ALBA MARÍN · BRAZO · SESIÓN DE 5 HORAS — RETRATO EN NEGRO Y GRIS CON TEXTO"
+      },
+      {
+        "video": "assets/videos/video-04.mp4",
+        "alt": "Tatuaje composición realista de jaguar, avioneta y paisaje en antebrazo",
+        "title": "Selva y paisaje",
+        "category": "realismo",
+        "artist": "Alba Marín",
+        "style_label": "Realismo · 6h sesión",
+        "year": "2025",
+        "caption": "REALISMO / ALBA MARÍN · ANTEBRAZO · SESIÓN DE 6 HORAS — COMPOSICIÓN EN ESCALA DE GRISES"
+      },
+      {
+        "video": "assets/videos/video-05.mp4",
+        "alt": "Manga japonesa en negro y gris con dragón, olas y flores de cerezo en brazo",
+        "title": "Dragón y sakura",
+        "category": "japones",
+        "artist": "Alba Marín",
+        "style_label": "Japonés · Manga completa",
+        "year": "2025",
+        "caption": "JAPONÉS / ALBA MARÍN · BRAZO COMPLETO · VARIAS SESIONES — DRAGÓN, OLAS Y SAKURA"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Fundadora & Artista residente",
+    "name": "Alba Marín",
+    "specialty": "Realismo, Blackwork & Fine Line",
+    "image": "assets/images/artist-01.jpg",
+    "alt": "Alba Marín, fundadora y artista tatuadora en Marink Tattoo Studio"
+  },
+  "showcase": {
+    "eyebrow": "Archivo fotográfico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Tatuaje realista en blanco y negro de jaguar con rosa y hojas tropicales en antebrazo",
+        "tab_title": "Jaguar y rosa",
+        "tab_subtitle": "Realismo · Alba Marín",
+        "stage_title": "Jaguar y rosa en antebrazo",
+        "desc": "Composición en escala de grises que integra la mirada del jaguar, follaje tropical y una rosa realista adaptada a la musculatura del antebrazo.",
+        "artist": "Alba Marín",
+        "zone": "Antebrazo exterior",
+        "duration": "5 horas · 1 sesión",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje realista de chimpancé entre hojas tropicales en brazo superior",
+        "tab_title": "Chimpancé botánico",
+        "tab_subtitle": "Realismo · Alba Marín",
+        "stage_title": "Chimpancé y follaje en brazo",
+        "desc": "Textura hiperrealista en piel y pelaje trabajada con agujas Magnum suaves y contraste limpio para mantener la definición tras la cicatrización.",
+        "artist": "Alba Marín",
+        "zone": "Brazo superior",
+        "duration": "6 horas · 1 sesión",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje realista en blanco y negro de Jesús Nazareno cargando la cruz en espalda",
+        "tab_title": "Nazareno de la Cruz",
+        "tab_subtitle": "Realismo · Alba Marín",
+        "stage_title": "Cristo cargando la cruz",
+        "desc": "Pieza religiosa de gran detalle en los bordados de la túnica, vetas de la madera y expresión del rostro sobre el omóplato derecho.",
+        "artist": "Alba Marín",
+        "zone": "Espalda / Escápula",
+        "duration": "7 horas · 1 sesión",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje microrealista mitológico con criatura alada, valquiria, Anubis y reloj de arena en gemelo",
+        "tab_title": "Mito y Anubis",
+        "tab_subtitle": "Microrealismo · Aroa Castaño",
+        "stage_title": "Composición mitológica en pierna",
+        "desc": "Escena vertical de tres planos con sombreado suave en negro y gris, unificando figuras mitológicas, reloj de arena y Ojo de Horus.",
+        "artist": "Aroa Castaño",
+        "zone": "Gemelo exterior",
+        "duration": "8 horas · 2 sesiones",
+        "style": "Microrealismo"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato en Ronda, la higiene de las cabinas y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Me tatué un antebrazo completo en realismo con Alba y el nivel de detalle y limpieza del estudio es espectacular.\"",
+        "detail": "Todo el material precintado, diseño personalizado al milímetro y una curación perfecta sin perder contraste.",
+        "author": "Javier Morales",
+        "initials": "JM",
+        "style": "Realismo"
+      },
+      {
+        "quote": "\"Aroa captó exactamente el diseño en blackwork que tenía en mente. Te asesoran con mucha paciencia sobre zona y tamaño.\"",
+        "detail": "Un estudio precioso en el centro de Ronda, ambiente súper tranquilo y cero prisas en cabina.",
+        "author": "Claudia Sánchez",
+        "initials": "CS",
+        "style": "Blackwork"
+      },
+      {
+        "quote": "\"Vine a hacerme un piercing con Palmira y salí encantada. Explica cada paso y cuida muchísimo la esterilización.\"",
+        "detail": "Te dan seguimiento después de la perforación y resuelven cualquier duda por WhatsApp al momento.",
+        "author": "Elena Domínguez",
+        "initials": "ED",
+        "style": "Piercing"
+      },
+      {
+        "quote": "\"Era mi primer tatuaje grande en la espalda y estaba nervioso, pero el equipo transmite muchísima profesionalidad.\"",
+        "detail": "Presupuesto claro desde el primer mensaje y resultado increíble desde el primer día hasta cicatrizado.",
+        "author": "Alejandro Ruiz",
+        "initials": "AR",
+        "style": "Realismo"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la señal para reservar cita?",
+      "answer": "Para bloquear día y cabina en nuestro estudio de Ronda solicitamos una señal previa que se descuenta íntegramente del precio final del tatuaje. Si necesitas reprogramar, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al finalizar colocamos un apósito protector según la pieza y te explicamos la rutina completa: lavado suave con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse o hacerse un piercing?",
+      "answer": "La edad mínima para tatuarse es de 18 años cumplidos presentando DNI, NIE o pasaporte en vigor el día de la sesión. Para piercing en menores de edad, consúltanos previamente por WhatsApp los requisitos de autorización."
+    },
+    {
+      "question": "¿También realizáis piercings en el estudio?",
+      "answer": "Sí, contamos con servicio profesional de piercing con Palmira Enríquez utilizando joyería biocompatible (titanio grado implante) y material estéril de un solo uso."
+    },
+    {
+      "question": "¿Cómo pido presupuesto para mi idea o cover-up?",
+      "answer": "Escríbenos por WhatsApp indicando tu idea, la zona del cuerpo, el tamaño aproximado en centímetros y alguna imagen de referencia. Te responderemos con una valoración personalizada."
+    }
+  ],
+  "triage": {
+    "styles": ["Realismo", "Blackwork", "Fine Line", "Japonés", "Piercing", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (11:00–14:00)", "default": false },
+      { "label": "Tarde", "value": "Tarde (con cita previa)", "default": false }
+    ]
+  }
+}

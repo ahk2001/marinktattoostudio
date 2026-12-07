@@ -1,0 +1,15 @@
+# Dependências / ambiente / deploy local
+.vercel
+.env
+.env.*
+
+# Arquivos brutos locais (mantidos apenas para regeneração local)
+info.txt
+assets/images/*.png
+assets/images/*.jpg
+assets/images/*.jpeg
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+*.tmp
