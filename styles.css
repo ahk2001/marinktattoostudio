@@ -1685,6 +1685,56 @@ html.is-safari .tattoo-band-bg img {
   }
 }
 
+.team-section {
+  padding: 0;
+  border: 0;
+  background-color: var(--bg-primary);
+}
+
+.team-section.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.team-section.is-visible .artist-fullscreen-media {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  background-color: var(--border-subtle);
+}
+
+.team-card {
+  height: 76svh;
+  min-height: 460px;
+}
+
+.team-card .artist-fullscreen-img {
+  object-position: center 16%;
+}
+
+@media (min-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .team-card {
+    height: clamp(540px, 84vh, 860px);
+  }
+
+  .team-card .artist-fullscreen-overlay {
+    padding: 40px 32px;
+  }
+
+  .team-card .artist-fullscreen-name {
+    font-size: clamp(26px, 2.7vw, 42px);
+  }
+}
+
 /* ==========================================================================
    4. Portfolio Showcase (Piezas en detalle — Split Interactive)
    ========================================================================== */
